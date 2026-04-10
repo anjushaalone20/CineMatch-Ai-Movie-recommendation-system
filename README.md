@@ -47,8 +47,8 @@ project anjusha/
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/anjushaalone20/CineMatch-AI.git
-   cd CineMatch-AI
+   git clone https://github.com/anjushaalone20/CineMatch-Ai-Movie-recommendation-system
+   cd CineMatch-Ai-Movie-recommendation-system
    ```
 
 2. **Create a virtual environment** (optional but recommended):
