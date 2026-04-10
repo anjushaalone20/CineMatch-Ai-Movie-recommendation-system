@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineMatch | Premium Bollywood Recommender</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <div class="app-container">
+        <header>
+            <div class="logo">
+                <i class="fas fa-film"></i>
+                <span>CineMatch AI</span>
+            </div>
+            <h1>Discover Your Next <span class="highlight">Favorite</span> Movie</h1>
+            <p class="subtitle">Personalized Bollywood recommendations powered by AI</p>
+        </header>
+
+        <main>
+            <section class="genre-section glass">
+                <h3>Select Genres You Like</h3>
+                <div id="genre-container" class="genre-grid">
+                    <!-- Genres will be injected here -->
+                    <div class="loader-dots">
+                        <span></span><span></span><span></span>
+                    </div>
+                </div>
+                <div class="actions">
+                    <button id="get-recs-btn" class="btn-primary" disabled>
+                        <span>Find Recommendations</span>
+                        <i class="fas fa-sparkles"></i>
+                    </button>
+                    <button id="clear-btn" class="btn-secondary">Clear All</button>
+                </div>
+            </section>
+
+            <section class="results-section">
+                <div id="results-header" class="hidden">
+                    <h2>Top Picks For You</h2>
+                </div>
+                <div id="results-grid" class="movie-grid">
+                    <!-- Movie cards will be injected here -->
+                </div>
+                <div id="results-loader" class="hidden">
+                    <div class="spinner"></div>
+                    <p>Analyzing tastes...</p>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 CineMatch AI. Built with ❤️ for Bollywood Lovers.</p>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
